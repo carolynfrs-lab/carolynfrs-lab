@@ -15,7 +15,7 @@
 
 Tecnologia, programação, desenvolvimento web, bancos de dados e novas ferramentas.
 
-## 🌼 Quero colaborar com
+## ✨ Quero colaborar com
 
 Projetos e atividades em que eu possa aprender, praticar e evoluir junto com outras pessoas.
 
