@@ -1,72 +1,34 @@
+<p align="center">
+  <img src="./assets/capa.svg" width="100%" alt="Oi, eu sou a Jayane, estudante de Ciência da Computação no UNIPÊ, em João Pessoa (PB)">
+</p>
 
-## 🚀 About Me
+<p align="center">
+  Construindo minha base em <b>programação, desenvolvimento web e bancos de dados</b> para iniciar minha carreira em TI.
+</p>
 
-Profissional em início de carreira, proativa e comprometida com o aprendizado contínuo. Atualmente, curso Ciência da Computação e atuo como Jovem Aprendiz em Gerenciamento de Obras. Possuo conhecimentos em AutoCAD, Excel e Microsoft Office, além de experiência com desenho técnico. Busco desenvolver minhas habilidades e construir minha carreira na área de tecnologia.
+<p align="center">
+  <img src="./assets/estudando.svg" width="49%" alt="Estudando: algoritmos e lógica, front-end e HTML, bancos de dados e SQL">
+  <img src="./assets/objetivos.svg" width="49%" alt="Quero: publicar meus projetos, ganhar prática em TI e aprender em equipe">
+</p>
 
-# Hi, I'm Jayane! 👋
-
-🎓 Estudante de Ciência da Computação
-
-💻 Em formação na área de Tecnologia
-
-📚 Conhecimentos em Informática, Excel, Microsoft Office e AutoCAD
-
-🚀 Atualmente desenvolvendo minha base em programação e Ciência da Computação
-## 🔗 Links
-
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayane-carolyne-45b0043a7/)
-
-
-## Other Common Github Profile Sections
-👩🏻‍💻 No momento, estou...
-
-Estudando Ciência da Computação e desenvolvendo meus primeiros conhecimentos e projetos na área de Tecnologia.
-
-📚 Atualmente aprendendo...
-
-Algoritmos e lógica de programação, desenvolvimento Front-End e modelagem de bancos de dados.
-
-🚀 Quero desenvolver...
-
-Minha experiência prática em Tecnologia e construir uma base sólida para iniciar minha carreira em TI.
-
-🤝 Quero colaborar com...
-
-Projetos e atividades que me permitam aprender, praticar e evoluir junto com outras pessoas.
-
-💡 Tenho interesse em...
+## 💡 Meus interesses
 
 Tecnologia, programação, desenvolvimento web, bancos de dados e novas ferramentas.
 
-📫 Entre em contato...
+## 🤝 Quero colaborar com
 
-LinkedIn ou pelas minhas redes profissionais.
+Projetos e atividades em que eu possa aprender, praticar e evoluir junto com outras pessoas.
 
+## 📎 Na minha mesa
 
-## 🛠 Skills
+Sou Assistente Administrativa (Jovem Aprendiz) e trabalho com planilhas, organização de dados e controle de processos.
 
-💻 Tecnologia e Informática
+`Excel` `Microsoft Office` `Informática` `AutoCAD` `Revit` `Desenho técnico`
 
-- Microsoft Office
-- Excel
-- Informática
-- AutoCAD
-- Desenho Técnico
+## ✂️ Meu jeito de trabalhar
 
-📚 Em aprendizado
+Organização, responsabilidade, proatividade, facilidade para aprender, trabalho em equipe e comunicação.
 
-- Algoritmos e Lógica de Programação
-- HTML
-- Desenvolvimento Front-End
-- Modelagem de Banco de Dados
-- SQL
+## 💌 Deixe um recado
 
-🤝 Soft Skills
-
-- Organização
-- Responsabilidade
-- Proatividade
-- Facilidade para aprender
-- Trabalho em equipe
-- Comunicação
-
+<a href="https://www.linkedin.com/in/jayane-carolyne-45b0043a7/">Fale comigo no LinkedIn</a>
