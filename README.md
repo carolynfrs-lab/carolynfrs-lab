@@ -19,7 +19,7 @@ Tecnologia, programação, desenvolvimento web, bancos de dados e novas ferramen
 
 Projetos e atividades em que eu possa aprender, praticar e evoluir junto com outras pessoas.
 
-## 🩵 Na minha mesa
+## ☁️ Na minha mesa
 
 Sou Assistente Administrativa (Jovem Aprendiz) e trabalho com planilhas, organização de dados e controle de processos.
 
@@ -29,6 +29,6 @@ Sou Assistente Administrativa (Jovem Aprendiz) e trabalho com planilhas, organiz
 
 Organização, responsabilidade, proatividade, facilidade para aprender, trabalho em equipe e comunicação.
 
-## 💌 Deixe um recado
+## ✉️ Deixe um recado
 
 <a href="https://www.linkedin.com/in/jayane-carolyne-45b0043a7/">Fale comigo no LinkedIn</a>
